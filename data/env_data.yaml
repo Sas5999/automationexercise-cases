@@ -1,0 +1,5 @@
+default_env: "dev"
+supported_envs:
+  - "dev"
+  - "staging"
+  - "prod"

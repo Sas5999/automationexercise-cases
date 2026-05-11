@@ -1,0 +1,3 @@
+base_url: "https://automationexercise.com"
+browser: "chromium"
+timeout_ms: 15000

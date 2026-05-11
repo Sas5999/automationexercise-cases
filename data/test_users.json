@@ -1,0 +1,21 @@
+{
+  "registration_template": {
+    "name": "Codex QA",
+    "password": "Password123!",
+    "day": "10",
+    "month": "5",
+    "year": "1990",
+    "newsletter": true,
+    "updates": true,
+    "first_name": "Codex",
+    "last_name": "Tester",
+    "company": "OpenAI QA",
+    "address1": "221B Test Street",
+    "address2": "Suite 14",
+    "country": "United States",
+    "state": "California",
+    "city": "San Francisco",
+    "zipcode": "94107",
+    "mobile": "1234567890"
+  }
+}

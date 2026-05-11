@@ -1,0 +1,27 @@
+{
+  "search_term": "Blue Top",
+  "comment": "Placing order through the automated checkout flow.",
+  "payment": {
+    "name_on_card": "Codex QA",
+    "card_number": "4242424242424242",
+    "cvc": "123",
+    "expiry_month": "12",
+    "expiry_year": "2030"
+  },
+  "review": {
+    "name": "Codex Reviewer",
+    "email": "codex.review@yopmail.com",
+    "message": "Great quality and smooth checkout experience."
+  },
+  "subscription_email": "codex.subscription@yopmail.com",
+  "category": {
+    "primary_group": "Women",
+    "primary_subcategory": "Tops",
+    "secondary_group": "Men",
+    "secondary_subcategory": "Jeans"
+  },
+  "brand": {
+    "primary": "Polo",
+    "secondary": "H&M"
+  }
+}

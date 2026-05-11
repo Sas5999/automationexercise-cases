@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.playwright/
+artifacts/
+allure-results/
+allure-report/
+.DS_Store
